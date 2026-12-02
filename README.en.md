@@ -98,6 +98,8 @@ The integrated base keeps components together, supports battery power and wirele
 
 [Open the STL print files](hardware/stl/) and print in millimetres at 100% scale. [STEP models](hardware/step/) are available for modifications.
 
+For wheel balance experiments, add the [32 mm snap-on roller](hardware/roller-32mm/). The bracket clips onto the original bottom cover, and the roller and axle print as one piece.
+
 <p align="center"><img src="docs/images/print-parts-en.svg" width="860" alt="Four numbered printable parts"></p>
 
 Print **1 Base, 2 Bottom cover, 3 Middle link and 4 Upper link**. Use the assembled model as a placement reference.

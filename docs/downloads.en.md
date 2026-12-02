@@ -33,6 +33,10 @@ This release supplies **hardware designs, binary firmware, a hardware example an
 <td align="center">Four solid parts and complete assembly</td>
 </tr>
 <tr>
+<td align="center"><a href="../hardware/roller-32mm/">32 mm snap-on roller</a></td>
+<td align="center">Bracket and one-piece roller STLs, assembly STEP and MuJoCo model</td>
+</tr>
+<tr>
 <td align="center"><a href="../SHA256SUMS">SHA-256 checksums</a></td>
 <td align="center">Verify the downloads</td>
 </tr>

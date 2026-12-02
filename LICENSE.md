@@ -13,8 +13,8 @@ This repository distributes hardware designs, local runtime scripts, binary firm
 </thead>
 <tbody>
 <tr>
-<td align="center"><code>hardware/stl/</code>、<code>hardware/step/</code> 中设计者修改的四个打印件</td>
-<td align="center"><code>GPL-3.0-only</code>，见 <a href="hardware/stl/COPYING">GPL 正文</a>。舵机参考几何保留各自来源 / The designer's four modified printable designs use GPL-3.0-only. Servo reference geometry retains its own provenance.</td>
+<td align="center"><code>hardware/stl/</code>、<code>hardware/step/</code> 中的打印设计及 <code>hardware/roller-32mm/</code> 的滚轮扩展设计</td>
+<td align="center"><code>GPL-3.0-only</code>，见 <a href="hardware/stl/COPYING">GPL 正文</a>。舵机参考几何保留各自来源 / The printable designs and roller extension use GPL-3.0-only. Servo reference geometry retains its own provenance.</td>
 </tr>
 <tr>
 <td align="center"><code>firmware/esp32/</code> 的 StackForce 固件二进制</td>

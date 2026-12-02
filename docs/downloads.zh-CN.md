@@ -33,6 +33,10 @@
 <td align="center">四个可编辑实体与整机装配 STEP</td>
 </tr>
 <tr>
+<td align="center"><a href="../hardware/roller-32mm/">32 mm 卡扣滚轮</a></td>
+<td align="center">托架和一体轮轴 STL、整机 STEP、MuJoCo 模型</td>
+</tr>
+<tr>
 <td align="center"><a href="../SHA256SUMS">SHA-256 校验值</a></td>
 <td align="center">核对上述下载</td>
 </tr>

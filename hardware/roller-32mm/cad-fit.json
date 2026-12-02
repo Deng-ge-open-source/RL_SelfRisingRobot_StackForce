@@ -1,0 +1,81 @@
+{
+  "input_STEP": "hardware/step/SelfRising-90S-assembled.stp",
+  "solid_intersections_mm3": {
+    "bracket": {
+      "stock_robot": 0,
+      "roller_with_journals": 0
+    },
+    "roller_with_journals": {
+      "stock_robot": 0,
+      "bracket": 0
+    }
+  },
+  "roller_diameter_mm": 32.0,
+  "roller_width_mm": 48.0,
+  "integral_journal_diameter_mm": 6.0,
+  "roller_tip_to_tip_mm": 60.0,
+  "total_axial_end_play_mm": 0.6000000000000014,
+  "wheel_clearance_between_fork_faces_mm": 0.8999999999999986,
+  "journal_bearing_diametral_clearance_mm": 0.40000000000000036,
+  "intersection_at_limits_of_axial_play_mm3": 0,
+  "wheel_top_to_original_cover_mm": 1.25,
+  "base_bottom_upright_clearance_mm": 33.25,
+  "bracket_lowest_upright_clearance_mm": 8.999999899999988,
+  "fit_latch_interference_per_side_mm": 0.8500000000000014,
+  "axle_snap_deflection_per_jaw_mm": 0.20000000000000018,
+  "press_path_rigid_geometry_overlap_mm3": {
+    "bracket": 0,
+    "axle": 0
+  },
+  "idealized_first_non_roller_contact_at_pitch_deg": [
+    38.96,
+    38.96
+  ],
+  "non_roller_clearance_at_0_10_20_30_deg_mm": [
+    [
+      9.0,
+      7.94,
+      7.13,
+      4.43
+    ],
+    [
+      9.0,
+      7.94,
+      7.13,
+      4.43
+    ]
+  ],
+  "cad_solid_volume_cm3": {
+    "bracket": 11.15,
+    "roller_with_journals": 38.93
+  },
+  "source_commit": "82e1345",
+  "print_mesh_validation": {
+    "01-snap-roller-bracket.stl": {
+      "triangles": 4856,
+      "bad_edges": 0,
+      "connected_components": 1,
+      "bounds_mm": [
+        -31.95,
+        31.95,
+        1.67,
+        30.35,
+        0.0,
+        63.2
+      ]
+    },
+    "02-32mm-roller-with-axle.stl": {
+      "triangles": 22956,
+      "bad_edges": 0,
+      "connected_components": 1,
+      "bounds_mm": [
+        -16.0,
+        16.0,
+        -30.0,
+        30.0,
+        0.0,
+        32.0
+      ]
+    }
+  }
+}

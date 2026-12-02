@@ -1,4 +1,5 @@
 hardware/step/*.stp binary
+hardware/roller-32mm/*.step binary
 firmware/esp32/third-party/** -whitespace
 *.bin -text
 *.zip -text

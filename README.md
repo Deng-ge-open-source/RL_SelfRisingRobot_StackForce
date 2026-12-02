@@ -136,6 +136,8 @@
 
 [查看 STL 打印文件](hardware/stl/)，以毫米为单位、100% 比例打印。需要修改结构时，可以下载 [STEP 模型](hardware/step/)。
 
+想试轮上平衡，可以加装 [32 mm 免螺丝滚轮](hardware/roller-32mm/)。托架扣在原版底盖上，滚轮与轴一体打印。
+
 <p align="center"><img src="docs/images/print-parts-zh-CN.svg" width="860" alt="打印件编号：1底座、2底盖、3中间连杆、4上部连杆"></p>
 
 四个分件分别是：**① 底座、② 底盖、③ 中间连杆、④ 上部连杆**。整机模型用于对照装配位置，打印时使用这四个分件。
