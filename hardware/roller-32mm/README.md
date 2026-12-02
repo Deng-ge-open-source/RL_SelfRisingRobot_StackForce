@@ -26,13 +26,13 @@ CAD 装配中，轮顶与底盖间隙为 1.25 mm，轮轴总轴向余量为 0.6 
 
 ## 仿真 / Simulation
 
-解压 ZIP，打开 `robot.xml`，使用 `upright` 初始姿态。模型保留两只原有舵机，滚轮自由转动。这个包提供模型与网格，闭环控制需要外部控制器。
+要直接运行闭环平衡，打开 [LQR 控制器与 Sim2Real 工程](control/)。如需单独使用模型，解压 MuJoCo ZIP 后打开 `robot.xml`，使用 `upright` 初始姿态。模型保留两只原有舵机，滚轮自由转动。
 
 ## Print and fit
 
 This extension clips onto the 60 × 60 × 2.5 mm bottom cover of the open-source 90S chassis. Print one bracket and one roller in millimetres at 100% scale. PETG is recommended for the bracket. Keep the axle parallel to the print bed and support its two projecting ends and the underside of the tread as needed. Push the bracket onto the bottom cover, then press both journals up into the bracket slots. Check that the wheel spins freely and both ends stay seated. Physical fit and durability still need to be checked on a printed prototype.
 
-Extract the MuJoCo ZIP, open `robot.xml`, and select the `upright` keyframe. The archive contains the model and meshes. Closed-loop motion requires an external controller.
+Use the [LQR Sim2Real project](control/) for closed-loop balance. To open the model by itself, extract the MuJoCo ZIP, open `robot.xml`, and select the `upright` keyframe.
 
 ## CAD source and licence
 

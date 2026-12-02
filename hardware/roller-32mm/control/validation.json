@@ -1,0 +1,54 @@
+{
+  "archive_sha256": "0a46a8c7759e1ca65e287be52cef97e7f4c59286dc953fdfc13a3aff96829d15",
+  "onnx_sha256": "208b0c73e620b8e1624cb53c3f9d7f503f00a59990d2c4e7269bff9c5b63dc67",
+  "mujoco": "3.3.8",
+  "firmware_graph_bytes": 2876,
+  "operators": [
+    "Add",
+    "Concat",
+    "MatMul",
+    "Max",
+    "Min",
+    "Mul",
+    "Slice",
+    "Sub"
+  ],
+  "edge_required_measurements": [
+    "imu_pitch",
+    "imu_y_angular_velocity"
+  ],
+  "edge_physical_outputs": 2,
+  "pulse_s": 0.06,
+  "control_hz": 50,
+  "physics_hz": 1000,
+  "hardware_validated": false,
+  "regressions": [
+    {
+      "force_n": 0.03,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 5.559,
+      "peak_tilt_deg": 8.98631645988906,
+      "max_upper_target_rad": 0.9599310755729675
+    },
+    {
+      "force_n": -0.03,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 5.439,
+      "peak_tilt_deg": 8.660957601247798,
+      "max_upper_target_rad": 0.9599310755729675
+    },
+    {
+      "force_n": 0,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 6.24,
+      "peak_tilt_deg": 0.01914242355987255,
+      "max_upper_target_rad": 0.41269922256469727
+    }
+  ],
+  "live_browser": {
+    "url": "https://sim2real.stackforce.cc/",
+    "local_sim_import": true,
+    "status": "策略已就绪 · 控制指令实时生效",
+    "displayed_frequency": "1000 / 50 Hz"
+  }
+}
