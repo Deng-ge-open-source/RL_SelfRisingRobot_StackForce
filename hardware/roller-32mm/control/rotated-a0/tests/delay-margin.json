@@ -1,0 +1,965 @@
+[
+  {
+    "delay_ms": 5,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.085,
+        "touch": [
+          0.564,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 36.16463464228583,
+        "final_tilt_deg": 36.16463464228583,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018005337176003739,
+        "max_roller_speed_mm_s": 192.3160885967483,
+        "final_roller_displacement_mm": -20.012344490438135
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.564,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 36.16463464228583,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018005337176003739,
+        "max_roller_speed_mm_s": 192.3160885967483,
+        "final_roller_displacement_mm": -20.012344490438135
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.564,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 36.16463464228583,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018005337176003739,
+        "max_roller_speed_mm_s": 192.3160885967483,
+        "final_roller_displacement_mm": -20.012344490438135
+      }
+    ]
+  },
+  {
+    "delay_ms": 10,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.09,
+        "touch": [
+          0.724,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 36.2610204628277,
+        "final_tilt_deg": 36.2610204628277,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001852227937639287,
+        "max_roller_speed_mm_s": 191.72746099889483,
+        "final_roller_displacement_mm": -20.074578628036203
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.724,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 36.2610204628277,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001852227937639287,
+        "max_roller_speed_mm_s": 191.72746099889483,
+        "final_roller_displacement_mm": -20.074578628036203
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.724,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 36.2610204628277,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001852227937639287,
+        "max_roller_speed_mm_s": 191.72746099889483,
+        "final_roller_displacement_mm": -20.074578628036203
+      }
+    ]
+  },
+  {
+    "delay_ms": 15,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.096,
+        "touch": [
+          0.539,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 38.3880615131223,
+        "final_tilt_deg": 38.3880615131223,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001791765344145243,
+        "max_roller_speed_mm_s": 234.96840446763375,
+        "final_roller_displacement_mm": 23.53982376116395
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.539,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 38.3880615131223,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001791765344145243,
+        "max_roller_speed_mm_s": 234.96840446763375,
+        "final_roller_displacement_mm": 23.53982376116395
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.539,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 38.3880615131223,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001791765344145243,
+        "max_roller_speed_mm_s": 234.96840446763375,
+        "final_roller_displacement_mm": 23.53982376116395
+      }
+    ]
+  },
+  {
+    "delay_ms": 17,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.099,
+        "touch": [
+          0.512,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 38.390881649916395,
+        "final_tilt_deg": 38.390881649916395,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0017452626598661268,
+        "max_roller_speed_mm_s": 235.9552917069018,
+        "final_roller_displacement_mm": 23.702321260314346
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.512,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 38.390881649916395,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0017452626598661268,
+        "max_roller_speed_mm_s": 235.9552917069018,
+        "final_roller_displacement_mm": 23.702321260314346
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.512,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 38.390881649916395,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0017452626598661268,
+        "max_roller_speed_mm_s": 235.9552917069018,
+        "final_roller_displacement_mm": 23.702321260314346
+      }
+    ]
+  },
+  {
+    "delay_ms": 18,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.118,
+        "touch": [
+          0.597,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 38.27605726592981,
+        "final_tilt_deg": 38.27605726592981,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018021029661963474,
+        "max_roller_speed_mm_s": 236.0018549938438,
+        "final_roller_displacement_mm": 23.854020121312935
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.597,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 38.27605726592981,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018021029661963474,
+        "max_roller_speed_mm_s": 236.0018549938438,
+        "final_roller_displacement_mm": 23.854020121312935
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.597,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 38.27605726592981,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018021029661963474,
+        "max_roller_speed_mm_s": 236.0018549938438,
+        "final_roller_displacement_mm": 23.854020121312935
+      }
+    ]
+  },
+  {
+    "delay_ms": 19,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.14,
+        "touch": [
+          0.785,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 37.996842701206454,
+        "final_tilt_deg": 37.996842701206454,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018464629472897032,
+        "max_roller_speed_mm_s": 234.27433859784708,
+        "final_roller_displacement_mm": 24.034542920308564
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.785,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 37.996842701206454,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018464629472897032,
+        "max_roller_speed_mm_s": 234.27433859784708,
+        "final_roller_displacement_mm": 24.034542920308564
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.785,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 37.996842701206454,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018464629472897032,
+        "max_roller_speed_mm_s": 234.27433859784708,
+        "final_roller_displacement_mm": 24.034542920308564
+      }
+    ]
+  },
+  {
+    "delay_ms": 20,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.019197319065513575,
+        "final_tilt_deg": 0.017480714910533966,
+        "roll_at_push_deg": 1.1044798735171768e-06,
+        "max_lower_target_deg": 8.481189371917162,
+        "max_upper_passive_deflection_deg": 0.0018958213327860017,
+        "max_roller_speed_mm_s": 0.014340130990014525,
+        "final_roller_displacement_mm": 1.5082090312756868e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.96,
+        "touch": null,
+        "peak_tilt_deg": 5.560170333314248,
+        "final_tilt_deg": 0.03707813344475932,
+        "roll_at_push_deg": 1.1044798735171768e-06,
+        "max_lower_target_deg": 49.934283287065945,
+        "max_upper_passive_deflection_deg": 0.0018957502660414333,
+        "max_roller_speed_mm_s": 23.303169395340966,
+        "final_roller_displacement_mm": 15.669993907241484
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.9350000000000005,
+        "touch": null,
+        "peak_tilt_deg": 5.6179434903311485,
+        "final_tilt_deg": 0.03689348804414646,
+        "roll_at_push_deg": 1.1044798735171768e-06,
+        "max_lower_target_deg": 33.15030784488256,
+        "max_upper_passive_deflection_deg": 0.0019219254683750498,
+        "max_roller_speed_mm_s": 21.80411852479141,
+        "final_roller_displacement_mm": -15.475995107033249
+      }
+    ]
+  },
+  {
+    "delay_ms": 21,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.019196256492046912,
+        "final_tilt_deg": 0.017480715035631155,
+        "roll_at_push_deg": 1.3865500810070533e-06,
+        "max_lower_target_deg": 8.481189371917162,
+        "max_upper_passive_deflection_deg": 0.001895821332828531,
+        "max_roller_speed_mm_s": 0.014385809777351584,
+        "final_roller_displacement_mm": 1.511431563239185e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.973,
+        "touch": null,
+        "peak_tilt_deg": 5.765551325876427,
+        "final_tilt_deg": 0.03708942693595395,
+        "roll_at_push_deg": 1.3865500810070533e-06,
+        "max_lower_target_deg": 50.904713025725464,
+        "max_upper_passive_deflection_deg": 0.001895750258701156,
+        "max_roller_speed_mm_s": 23.950963842644903,
+        "final_roller_displacement_mm": 15.678977097115562
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.947,
+        "touch": null,
+        "peak_tilt_deg": 5.825696313241132,
+        "final_tilt_deg": 0.036879957019512986,
+        "roll_at_push_deg": 1.3865500810070533e-06,
+        "max_lower_target_deg": 34.12723772352723,
+        "max_upper_passive_deflection_deg": 0.0019217989814188778,
+        "max_roller_speed_mm_s": 22.376546176261503,
+        "final_roller_displacement_mm": -15.46837514843373
+      }
+    ]
+  },
+  {
+    "delay_ms": 22,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.01919538874432289,
+        "final_tilt_deg": 0.017480715244126473,
+        "roll_at_push_deg": 1.6724728550103458e-06,
+        "max_lower_target_deg": 8.481700228855209,
+        "max_upper_passive_deflection_deg": 0.001895821332811472,
+        "max_roller_speed_mm_s": 0.014430555360062174,
+        "final_roller_displacement_mm": 1.5135869987914496e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.976,
+        "touch": null,
+        "peak_tilt_deg": 5.9775803628774105,
+        "final_tilt_deg": 0.037104081243164014,
+        "roll_at_push_deg": 1.6724728550103458e-06,
+        "max_lower_target_deg": 51.88100528391573,
+        "max_upper_passive_deflection_deg": 0.0018957502511588865,
+        "max_roller_speed_mm_s": 24.601501763755966,
+        "final_roller_displacement_mm": 15.689570149190368
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.959,
+        "touch": null,
+        "peak_tilt_deg": 6.0400762192294355,
+        "final_tilt_deg": 0.036865635778029315,
+        "roll_at_push_deg": 1.6724728550103458e-06,
+        "max_lower_target_deg": 35.110331159496475,
+        "max_upper_passive_deflection_deg": 0.0019216509469514264,
+        "max_roller_speed_mm_s": 22.949194226273896,
+        "final_roller_displacement_mm": -15.459649901088696
+      }
+    ]
+  },
+  {
+    "delay_ms": 23,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.019194686455683823,
+        "final_tilt_deg": 0.017480715035631155,
+        "roll_at_push_deg": 1.9802362940108254e-06,
+        "max_lower_target_deg": 8.482735252574845,
+        "max_upper_passive_deflection_deg": 0.001895821332809464,
+        "max_roller_speed_mm_s": 0.014474360048523524,
+        "final_roller_displacement_mm": 1.5132356173674921e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.978,
+        "touch": null,
+        "peak_tilt_deg": 6.197039936544918,
+        "final_tilt_deg": 0.037122894537725555,
+        "roll_at_push_deg": 1.9802362940108254e-06,
+        "max_lower_target_deg": 52.86846347810166,
+        "max_upper_passive_deflection_deg": 0.0018957502437442137,
+        "max_roller_speed_mm_s": 25.25921052691029,
+        "final_roller_displacement_mm": 15.702236757469137
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.9719999999999995,
+        "touch": null,
+        "peak_tilt_deg": 6.262327352364637,
+        "final_tilt_deg": 0.0368502092991673,
+        "roll_at_push_deg": 1.9802362940108254e-06,
+        "max_lower_target_deg": 36.10486777714156,
+        "max_upper_passive_deflection_deg": 0.00192148902201346,
+        "max_roller_speed_mm_s": 23.52596976309722,
+        "final_roller_displacement_mm": -15.449569089558926
+      }
+    ]
+  },
+  {
+    "delay_ms": 24,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.019194117421079158,
+        "final_tilt_deg": 0.01748071520242741,
+        "roll_at_push_deg": 2.286834047094171e-06,
+        "max_lower_target_deg": 8.48393776296587,
+        "max_upper_passive_deflection_deg": 0.001895821332765672,
+        "max_roller_speed_mm_s": 0.01451721976884907,
+        "final_roller_displacement_mm": 1.5115498686046891e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.99,
+        "touch": null,
+        "peak_tilt_deg": 6.425442250426076,
+        "final_tilt_deg": 0.03714703726011256,
+        "roll_at_push_deg": 2.286834047094171e-06,
+        "max_lower_target_deg": 53.87472011602607,
+        "max_upper_passive_deflection_deg": 0.0018957502360157563,
+        "max_roller_speed_mm_s": 25.930495338546987,
+        "final_roller_displacement_mm": 15.717648142798899
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.975,
+        "touch": null,
+        "peak_tilt_deg": 6.501025892139318,
+        "final_tilt_deg": 0.036833249306943816,
+        "roll_at_push_deg": 2.286834047094171e-06,
+        "max_lower_target_deg": 37.11846115915424,
+        "max_upper_passive_deflection_deg": 0.0019213286668304753,
+        "max_roller_speed_mm_s": 24.112505866015752,
+        "final_roller_displacement_mm": -15.437784340155385
+      }
+    ]
+  },
+  {
+    "delay_ms": 25,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.01919364359879442,
+        "final_tilt_deg": 0.01748071520242741,
+        "roll_at_push_deg": 2.5976654151819013e-06,
+        "max_lower_target_deg": 8.485378945435782,
+        "max_upper_passive_deflection_deg": 0.0018958213327771758,
+        "max_roller_speed_mm_s": 0.014559133784353808,
+        "final_roller_displacement_mm": 1.51220408972641e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.992,
+        "touch": null,
+        "peak_tilt_deg": 6.668228237985269,
+        "final_tilt_deg": 0.03717831551775591,
+        "roll_at_push_deg": 2.5976654151819013e-06,
+        "max_lower_target_deg": 54.91089538060095,
+        "max_upper_passive_deflection_deg": 0.0018957502279401824,
+        "max_roller_speed_mm_s": 26.624726659893767,
+        "final_roller_displacement_mm": 15.73683136294629
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.984,
+        "touch": null,
+        "peak_tilt_deg": 6.7539768239778875,
+        "final_tilt_deg": 0.036814130186833965,
+        "roll_at_push_deg": 2.5976654151819013e-06,
+        "max_lower_target_deg": 38.162219489971385,
+        "max_upper_passive_deflection_deg": 0.0019214673276893729,
+        "max_roller_speed_mm_s": 24.717018125654853,
+        "final_roller_displacement_mm": -15.423784357391613
+      }
+    ]
+  },
+  {
+    "delay_ms": 26,
+    "trials": [
+      {
+        "force_n": 0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.01919321786463159,
+        "final_tilt_deg": 0.0174807153275246,
+        "roll_at_push_deg": 2.9283521976877356e-06,
+        "max_lower_target_deg": 8.48716768344479,
+        "max_upper_passive_deflection_deg": 0.0018958213327382688,
+        "max_roller_speed_mm_s": 0.014600104431680016,
+        "final_roller_displacement_mm": 1.5028553707052694e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.909,
+        "touch": null,
+        "peak_tilt_deg": 6.957328510629157,
+        "final_tilt_deg": 0.03721748909448511,
+        "roll_at_push_deg": 2.9283521976877356e-06,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001895750219226288,
+        "max_roller_speed_mm_s": 26.521421396943705,
+        "final_roller_displacement_mm": 15.759326746103447
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.991,
+        "touch": null,
+        "peak_tilt_deg": 7.016686038104666,
+        "final_tilt_deg": 0.03679182247018101,
+        "roll_at_push_deg": 2.9283521976877356e-06,
+        "max_lower_target_deg": 39.252495250045264,
+        "max_upper_passive_deflection_deg": 0.001921619382382347,
+        "max_roller_speed_mm_s": 25.351591752691554,
+        "final_roller_displacement_mm": -15.406744915774913
+      }
+    ]
+  },
+  {
+    "delay_ms": 27,
+    "trials": [
+      {
+        "force_n": 0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.019192775239203968,
+        "final_tilt_deg": 0.017480715410922727,
+        "roll_at_push_deg": 3.1833740887168274e-06,
+        "max_lower_target_deg": 8.489478741432722,
+        "max_upper_passive_deflection_deg": 0.0018958213328153274,
+        "max_roller_speed_mm_s": 0.014640136870159198,
+        "final_roller_displacement_mm": 1.4668587872135319e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.817,
+        "touch": null,
+        "peak_tilt_deg": 7.2633564905714465,
+        "final_tilt_deg": 0.03726993021039271,
+        "roll_at_push_deg": 3.1833740887168274e-06,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018957502292334654,
+        "max_roller_speed_mm_s": 26.339619102399293,
+        "final_roller_displacement_mm": 15.78890790406884
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.996,
+        "touch": null,
+        "peak_tilt_deg": 7.290060755362716,
+        "final_tilt_deg": 0.03676404956022384,
+        "roll_at_push_deg": 3.1833740887168274e-06,
+        "max_lower_target_deg": 40.41350124722797,
+        "max_upper_passive_deflection_deg": 0.0019217828844792413,
+        "max_roller_speed_mm_s": 26.03410123679599,
+        "final_roller_displacement_mm": -15.384995856714005
+      }
+    ]
+  },
+  {
+    "delay_ms": 28,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 7.5,
+        "touch": null,
+        "peak_tilt_deg": 0.019192223372079042,
+        "final_tilt_deg": 0.017480715431772258,
+        "roll_at_push_deg": 7.85817632327011e-06,
+        "max_lower_target_deg": 8.492604433001375,
+        "max_upper_passive_deflection_deg": 0.0018958216462559505,
+        "max_roller_speed_mm_s": 0.014679238845043182,
+        "final_roller_displacement_mm": 1.320240523849936e-05
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.77,
+        "touch": null,
+        "peak_tilt_deg": 7.589565729595766,
+        "final_tilt_deg": 0.03734576991571904,
+        "roll_at_push_deg": 7.85817632327011e-06,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001895751034931161,
+        "max_roller_speed_mm_s": 26.154035546580147,
+        "final_roller_displacement_mm": 15.831360711725376
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": true,
+        "continuous_settled_s": 5.771,
+        "touch": null,
+        "peak_tilt_deg": 7.575788286993247,
+        "final_tilt_deg": 0.03671538329054084,
+        "roll_at_push_deg": 7.85817632327011e-06,
+        "max_lower_target_deg": 41.67994934961949,
+        "max_upper_passive_deflection_deg": 0.0019219527513666243,
+        "max_roller_speed_mm_s": 26.792320260137657,
+        "final_roller_displacement_mm": -15.350079967724403
+      }
+    ]
+  },
+  {
+    "delay_ms": 29,
+    "trials": [
+      {
+        "force_n": 0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 3.157,
+        "touch": null,
+        "peak_tilt_deg": 1.078284246788138,
+        "final_tilt_deg": 0.4162988502541772,
+        "roll_at_push_deg": 0.0004038750587479841,
+        "max_lower_target_deg": 24.391912964584666,
+        "max_upper_passive_deflection_deg": 0.0018974570813249216,
+        "max_roller_speed_mm_s": 12.751170716899116,
+        "final_roller_displacement_mm": 0.9053426897649153
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.029999999999999805,
+        "touch": null,
+        "peak_tilt_deg": 7.86530083002557,
+        "final_tilt_deg": 0.16818772275556698,
+        "roll_at_push_deg": 0.0004038750587479841,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018957873850219825,
+        "max_roller_speed_mm_s": 25.963931428856252,
+        "final_roller_displacement_mm": 17.412070652525493
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.02200000000000002,
+        "touch": null,
+        "peak_tilt_deg": 7.8797615558933805,
+        "final_tilt_deg": 0.39404395581279533,
+        "roll_at_push_deg": 0.0004038750587479841,
+        "max_lower_target_deg": 43.01561606259076,
+        "max_upper_passive_deflection_deg": 0.0019221110298930962,
+        "max_roller_speed_mm_s": 27.600008541326506,
+        "final_roller_displacement_mm": -13.7155772703009
+      }
+    ]
+  },
+  {
+    "delay_ms": 30,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 1.117,
+        "touch": null,
+        "peak_tilt_deg": 2.468171348792868,
+        "final_tilt_deg": 2.1271764175501002,
+        "roll_at_push_deg": 0.03037378025095652,
+        "max_lower_target_deg": 33.87615380705623,
+        "max_upper_passive_deflection_deg": 0.0018982756918491527,
+        "max_roller_speed_mm_s": 19.062416830443304,
+        "final_roller_displacement_mm": 1.6511537274932764
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.039999999999999813,
+        "touch": null,
+        "peak_tilt_deg": 8.318532931667331,
+        "final_tilt_deg": 1.9647570992298928,
+        "roll_at_push_deg": 0.03037378025095652,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.0018978079723184292,
+        "max_roller_speed_mm_s": 25.722700826616098,
+        "final_roller_displacement_mm": 17.955016825957898
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.016000000000000014,
+        "touch": null,
+        "peak_tilt_deg": 8.583537418573552,
+        "final_tilt_deg": 0.7624578537116482,
+        "roll_at_push_deg": 0.03037378025095652,
+        "max_lower_target_deg": 46.76967845763005,
+        "max_upper_passive_deflection_deg": 0.001920644904724948,
+        "max_roller_speed_mm_s": 26.723738276563587,
+        "final_roller_displacement_mm": -13.486014813797562
+      }
+    ]
+  },
+  {
+    "delay_ms": 35,
+    "trials": [
+      {
+        "force_n": 0.0,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.278,
+        "touch": [
+          0.917,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 36.26791204741131,
+        "final_tilt_deg": 36.26791204741131,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001860685832430448,
+        "max_roller_speed_mm_s": 186.49710513995788,
+        "final_roller_displacement_mm": -20.167630682118048
+      },
+      {
+        "force_n": 0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.917,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 36.26791204741131,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001860685832430448,
+        "max_roller_speed_mm_s": 186.49710513995788,
+        "final_roller_displacement_mm": -20.167630682118048
+      },
+      {
+        "force_n": -0.01,
+        "initial_roll_deg": 0.0,
+        "pretrimmed": true,
+        "pass": false,
+        "continuous_settled_s": 0.0,
+        "touch": [
+          0.917,
+          "bracket_cad"
+        ],
+        "peak_tilt_deg": 0.0,
+        "final_tilt_deg": 36.26791204741131,
+        "roll_at_push_deg": null,
+        "max_lower_target_deg": 55.0,
+        "max_upper_passive_deflection_deg": 0.001860685832430448,
+        "max_roller_speed_mm_s": 186.49710513995788,
+        "final_roller_displacement_mm": -20.167630682118048
+      }
+    ]
+  }
+]

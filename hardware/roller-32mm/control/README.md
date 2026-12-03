@@ -1,5 +1,7 @@
 # 32 mm 滚轮不倒翁 · LQR
 
+本页是 A1 上舵机版本，验证模型使用了简化的上摆杆。按仓库 STEP 重建后，这组 ONNX 会在直立启动时碰地。采用真实装配几何的实验见 [滚轮转 90°、A0 下舵机平衡](rotated-a0/)。
+
 - [Sim2Real 工程 roller32-lqr.sim](roller32-lqr.sim) 内含 32 mm 一体轮模型、ONNX 和观测／动作映射。
 - [ONNX 策略 roller32-lqr.onnx](roller32-lqr.onnx) 可导入已配置好对应映射的工程。
 - [控制器参数](controller.json)、[ONNX 导出脚本](export_lqr.py)和[验证结果](validation.json)。

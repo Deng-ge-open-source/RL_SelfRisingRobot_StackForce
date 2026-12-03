@@ -32,7 +32,7 @@ def json_bytes(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode()
 
 
-def controller_onnx(parameters):
+def controller_onnx(parameters, *, model_id=ID, active_servo=1):
     a = np.array(parameters["a"])
     b = np.array(parameters["b"])
     update = np.array(parameters["observer_gain"])
@@ -55,38 +55,49 @@ def controller_onnx(parameters):
         return op("Slice", name, "obs", constant(name+"_start", [start], np.int64),
                   constant(name+"_end", [end], np.int64), constant(name+"_axis", [1], np.int64))
 
-    measurement = cut("imu_pitch_and_rate", 0, 2)
+    roll = active_servo == 0
+    measurement = cut("imu_roll_and_rate" if roll else "imu_pitch_and_rate", 0, 2)
     pending = cut("pending_target", 2, 3)
     predicted = cut("predicted_state", 3, 7)
-    relative = op("Sub", "prediction_about_trim", predicted, constant("state_trim", ref))
+    relative = predicted if roll else op("Sub", "prediction_about_trim", predicted, constant("state_trim", ref))
     observer_prior = op("MatMul", "observer_prior", relative, constant("prior_weights", (mask @ (np.eye(4)-update @ c)).T))
     observer_measured = op("MatMul", "observer_measured", measurement, constant("imu_weights", (mask @ update + c.T).T))
     state = op("Add", "corrected_state_about_trim", observer_prior, observer_measured)
-    command_relative = op("Sub", "command_about_trim", pending, constant("command_trim", [trim]))
+    command_trim = constant("command_trim", [trim])
+    command_relative = pending if roll else op("Sub", "command_about_trim", pending, command_trim)
+    target_base = op("Add", "pending_absolute", pending, command_trim) if roll else pending
     state_delta = op("MatMul", "state_delta", state, constant("state_gain", -gains[:4].reshape(4, 1)))
     command_delta = op("Mul", "command_delta", command_relative, constant("command_gain", [-gains[4]]))
     delta = op("Add", "delta", state_delta, command_delta)
     bounded_delta = op("Min", "bounded_delta", op("Max", "delta_floor", delta,
                        constant("minus_step_limit", [-STEP_LIMIT])), constant("step_limit", [STEP_LIMIT]))
-    goal = op("Add", "goal", pending, bounded_delta)
+    goal = op("Add", "goal", target_base, bounded_delta)
     next_target = op("Min", "next_target", op("Max", "target_floor", goal,
                       constant("minus_limit", [-LIMIT])), constant("limit", [LIMIT]))
     prediction = op("Add", "next_prediction_about_trim",
                     op("MatMul", "state_prediction", state, constant("a", a.T)),
                     op("MatMul", "command_prediction", command_relative, constant("b", b.reshape(1,4))))
-    next_prediction = op("Add", "next_prediction", prediction, "state_trim")
-    # Emit the previous target to the servo and keep the new target for the next tick.
-    op("Concat", "actions", constant("lower_servo_neutral", [[0.]]), pending, next_target,
-       next_prediction, axis=1)
-    graph = helper.make_graph(nodes, ID, [helper.make_tensor_value_info("obs", TensorProto.FLOAT, [1, DIM])],
+    if roll:
+        # Both the feedback memory and the motor action use offsets so that
+        # a zero-initialized runtime starts from the calibrated roll trim.
+        next_relative = op("Sub", "next_relative_target", next_target, command_trim)
+        lower = op("Add", "lower_offset", pending, constant("lower_static_offset", [trim - ref[1]]))
+        op("Concat", "actions", lower, constant("upper_servo_neutral", [[0.]]), next_relative, prediction, axis=1)
+    else:
+        next_prediction = op("Add", "next_prediction", prediction, "state_trim")
+        op("Concat", "actions", constant("lower_servo_neutral", [[0.]]), pending, next_target, next_prediction, axis=1)
+    graph = helper.make_graph(nodes, model_id, [helper.make_tensor_value_info("obs", TensorProto.FLOAT, [1, DIM])],
                               [helper.make_tensor_value_info("actions", TensorProto.FLOAT, [1, DIM])], initializers)
     model = helper.make_model(graph, producer_name="StackForce", ir_version=8, opset_imports=[helper.make_opsetid("", 13)])
     helper.set_model_props(model, {
         "controller": "Delay-augmented LQR with IMU-corrected linear observer",
         "control_hz": "50",
-        "measurement": "body pitch (rad), body Y angular velocity (rad/s)",
-        "memory": "pending upper target, predicted pitch, joint position, pitch rate, joint velocity; initialize at zero",
-        "output": "lower target, delayed upper target, next pending target, next predicted state",
+        "measurement": "body roll (rad), body X angular velocity (rad/s)" if roll else
+                       "body pitch (rad), body Y angular velocity (rad/s)",
+        "memory": "pending lower target and predicted roll/joint states relative to trim; initialize at zero" if roll else
+                  "pending upper target, predicted pitch, joint position, pitch rate, joint velocity; initialize at zero",
+        "output": "delayed lower offset from calibrated start angle, upper neutral, relative memory" if roll else
+                  "lower target, delayed upper target, next pending target, next predicted state",
     })
     onnx.checker.check_model(model, full_check=True)
     return model.SerializeToString()

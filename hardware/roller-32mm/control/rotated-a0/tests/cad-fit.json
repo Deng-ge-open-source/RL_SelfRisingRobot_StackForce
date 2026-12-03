@@ -1,0 +1,12 @@
+{
+  "bracket_stock_mm3": 0,
+  "roller_stock_mm3": 0,
+  "slide_path_contingent_on_snap_compliance_mm3": [
+    0,
+    0
+  ],
+  "tilt_clearance_limits_degrees": [
+    38.95558834075928,
+    38.95558834075928
+  ]
+}

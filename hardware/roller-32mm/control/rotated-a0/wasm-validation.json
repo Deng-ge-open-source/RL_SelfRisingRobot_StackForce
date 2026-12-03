@@ -1,0 +1,68 @@
+{
+  "archive_sha256": "f7cc3f465e17a9546d39119791f4868d687e62396a18d5531e339f955119263e",
+  "onnx_sha256": "c7cacbf48f497d1c9f6e6b84e980f17bae652541a84be52ee1d05defc94547d9",
+  "mujoco": "3.3.8",
+  "firmware_graph_bytes": 2864,
+  "operators": [
+    "Add",
+    "Concat",
+    "MatMul",
+    "Max",
+    "Min",
+    "Mul",
+    "Slice",
+    "Sub"
+  ],
+  "edge_required_measurements": [
+    "imu_roll",
+    "imu_x_angular_velocity"
+  ],
+  "edge_physical_outputs": 2,
+  "pulse_s": 0.06,
+  "control_hz": 50,
+  "physics_hz": 1000,
+  "hardware_validated": false,
+  "regressions": [
+    {
+      "force_n": 0,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 6.24,
+      "peak_tilt_deg": 0.017480715431772258,
+      "max_lower_target_rad": 0.14802497105182993
+    },
+    {
+      "force_n": 0.01,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 5.928,
+      "peak_tilt_deg": 5.322861066723627,
+      "max_lower_target_rad": 0.8483892724986553
+    },
+    {
+      "force_n": -0.01,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 5.903,
+      "peak_tilt_deg": 5.392194519709276,
+      "max_lower_target_rad": 0.5558903171543599
+    },
+    {
+      "force_n": 0.016,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 5.882,
+      "peak_tilt_deg": 9.593126465836608,
+      "max_lower_target_rad": 0.959931080150175
+    },
+    {
+      "force_n": -0.016,
+      "first_non_roller_ground_contact": null,
+      "continuous_stable_s": 5.846,
+      "peak_tilt_deg": 8.960015860586052,
+      "max_lower_target_rad": 0.95993107099576
+    }
+  ],
+  "live_browser": {
+    "url": "https://sim2real.stackforce.cc/",
+    "local_sim_import": true,
+    "status": "策略已就绪 · 控制指令实时生效",
+    "displayed_frequency": "1000 / 50 Hz"
+  }
+}

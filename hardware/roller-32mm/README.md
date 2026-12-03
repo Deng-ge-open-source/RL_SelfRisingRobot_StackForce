@@ -26,13 +26,13 @@ CAD 装配中，轮顶与底盖间隙为 1.25 mm，轮轴总轴向余量为 0.6 
 
 ## 仿真 / Simulation
 
-要直接运行闭环平衡，打开 [LQR 控制器与 Sim2Real 工程](control/)。如需单独使用模型，解压 MuJoCo ZIP 后打开 `robot.xml`，使用 `upright` 初始姿态。模型保留两只原有舵机，滚轮自由转动。
+按 GitHub 装配结构测试闭环平衡，可以打开 [滚轮转 90°、A0 下舵机平衡的 Sim2Real 工程](control/rotated-a0/)。如需单独使用初版模型，解压 MuJoCo ZIP 后打开 `robot.xml`，使用 `upright` 初始姿态。
 
 ## Print and fit
 
 This extension clips onto the 60 × 60 × 2.5 mm bottom cover of the open-source 90S chassis. Print one bracket and one roller in millimetres at 100% scale. PETG is recommended for the bracket. Keep the axle parallel to the print bed and support its two projecting ends and the underside of the tread as needed. Push the bracket onto the bottom cover, then press both journals up into the bracket slots. Check that the wheel spins freely and both ends stay seated. Physical fit and durability still need to be checked on a printed prototype.
 
-Use the [LQR Sim2Real project](control/) for closed-loop balance. To open the model by itself, extract the MuJoCo ZIP, open `robot.xml`, and select the `upright` keyframe.
+Use the [90° roller, A0 balance experiment](control/rotated-a0/) to test closed-loop balance with the GitHub assembly geometry. For the original simulation model, extract the MuJoCo ZIP, open `robot.xml`, and select the `upright` keyframe.
 
 ## CAD source and licence
 
